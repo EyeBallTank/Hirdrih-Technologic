@@ -72,7 +72,7 @@ grow_vertical = 2
 [node name="ImagesToShow" parent="." instance=ExtResource("2_t21f5")]
 position = Vector2(536, 225)
 spritename = "test"
-number = 38
+number = 42
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 collision_layer = 2

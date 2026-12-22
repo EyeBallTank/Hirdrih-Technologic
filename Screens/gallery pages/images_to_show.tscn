@@ -1,4 +1,4 @@
-[gd_scene load_steps=234 format=3 uid="uid://w3he56eg4uvx"]
+[gd_scene load_steps=238 format=3 uid="uid://w3he56eg4uvx"]
 
 [ext_resource type="Script" path="res://Screens/gallery pages/images_to_show.gd" id="1_lcmba"]
 [ext_resource type="Texture2D" uid="uid://csqb05x5020oa" path="res://assets/sprites/art gallery/hirdrih/01 hirdrih art showcase v3.png" id="2_1kgtg"]
@@ -228,6 +228,10 @@
 [ext_resource type="Texture2D" uid="uid://bajvcp6rgyjfq" path="res://assets/sprites/art gallery/hidden silly images/a nice collection 017.png" id="183_3lo1l"]
 [ext_resource type="Texture2D" uid="uid://d2pc0665qqkhd" path="res://assets/sprites/art gallery/hidden silly images/a nice collection 018.png" id="184_ur14m"]
 [ext_resource type="Texture2D" uid="uid://dxl1w1vo3ngwq" path="res://assets/sprites/art gallery/hidden silly images/cecille and marta together.png" id="190_1tc78"]
+[ext_resource type="Texture2D" uid="uid://dk4auyyfybf6x" path="res://assets/sprites/art gallery/hidden silly images/zzz strong collection 01.png" id="206_8an1x"]
+[ext_resource type="Texture2D" uid="uid://c5cita6g8vvet" path="res://assets/sprites/art gallery/hidden silly images/zzz strong collection 02.png" id="207_8abs2"]
+[ext_resource type="Texture2D" uid="uid://bg8mvfeypdmsl" path="res://assets/sprites/art gallery/hidden silly images/zzz strong collection 03.png" id="208_x276b"]
+[ext_resource type="Texture2D" uid="uid://ch2i0krgyjqrb" path="res://assets/sprites/art gallery/hidden silly images/zzz strong collection 04.png" id="209_hrsl5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rk531"]
 atlas = ExtResource("3_s72yf")
@@ -900,6 +904,18 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("31_poamp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_8an1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_8abs2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_x276b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_hrsl5")
 }],
 "loop": false,
 "name": &"test",
