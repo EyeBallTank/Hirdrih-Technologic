@@ -181,7 +181,7 @@ animations = [{
 
 [sub_resource type="Animation" id="Animation_gkxkj"]
 resource_name = "Conversation"
-length = 20.0
+length = 14.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -189,7 +189,7 @@ tracks/0/path = NodePath("CanvasLayer/ConvoTimelineTestBar:visible")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 19.8333, 19.9333),
+"times": PackedFloat32Array(0, 13.8333, 13.9333),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -201,7 +201,7 @@ tracks/1/path = NodePath("CanvasLayer/ConvoTimelineTestMarker:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 19.8333),
+"times": PackedFloat32Array(0, 13.8333),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(52.1, 631.4), Vector2(575.543, 631.4)]
@@ -213,7 +213,7 @@ tracks/2/path = NodePath("CanvasLayer/ConvoTimelineTestMarker:scale")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 19.8333),
+"times": PackedFloat32Array(0, 13.8333),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(4.676, 4.676), Vector2(353.638, 4.676)]
@@ -225,7 +225,7 @@ tracks/3/path = NodePath("CanvasLayer/ConvoTimelineTestMarker:visible")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 19.8333, 19.9333),
+"times": PackedFloat32Array(0, 13.8333, 13.9333),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -237,7 +237,7 @@ tracks/4/path = NodePath("CanvasLayer/NPCPortrait:visible")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0, 19.8, 19.9),
+"times": PackedFloat32Array(0, 13.8, 13.9),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -249,10 +249,10 @@ tracks/5/path = NodePath("CanvasLayer/NameTitle/Label2:text")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0, 4.9, 5, 9.9, 10, 14.9, 15),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 3.9, 4, 8.9, 9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 1,
-"values": ["McSherry Triffelo", "McSherry Triffelo", "Wendy", "Wendy", "Sandy", "Sandy", "McSherry Triffelo"]
+"values": ["Touni Henson", "Touni Henson", "Dexter Speedgard", "Dexter Speedgard", "Touni Henson"]
 }
 tracks/6/type = "value"
 tracks/6/imported = false
@@ -261,10 +261,10 @@ tracks/6/path = NodePath("CanvasLayer/NPCPortrait:animation")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(0, 4.9, 5, 9.9, 10, 14.9, 15),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 3.9, 4, 8.9, 9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 1,
-"values": [&"mcsherry", &"mcsherry", &"wendy", &"wendy", &"sandy", &"sandy", &"mcsherryupset"]
+"values": [&"touni", &"touni", &"dexter", &"dexter", &"touni"]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
@@ -273,7 +273,7 @@ tracks/7/path = NodePath("CanvasLayer/NinePatchRectLast:visible")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(0, 19.8, 19.9),
+"times": PackedFloat32Array(0, 13.8, 13.9),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -281,11 +281,11 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("CanvasLayer/NinePatchRectLast4:visible")
+tracks/8/path = NodePath("CanvasLayer/NinePatchRectLast3:visible")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
-"times": PackedFloat32Array(0, 4.9, 5),
+"times": PackedFloat32Array(0, 3.9, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -293,23 +293,11 @@ tracks/8/keys = {
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("CanvasLayer/NinePatchRectLast3:visible")
+tracks/9/path = NodePath("CanvasLayer/NinePatchRectLast2:visible")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
-"times": PackedFloat32Array(0, 9.9, 10),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 1,
-"values": [true, true, false]
-}
-tracks/10/type = "value"
-tracks/10/imported = false
-tracks/10/enabled = true
-tracks/10/path = NodePath("CanvasLayer/NinePatchRectLast2:visible")
-tracks/10/interp = 1
-tracks/10/loop_wrap = true
-tracks/10/keys = {
-"times": PackedFloat32Array(0, 14.9, 15),
+"times": PackedFloat32Array(0, 8.9, 9),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -416,7 +404,7 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("CanvasLayer/NinePatchRectLast4:visible")
+tracks/8/path = NodePath("CanvasLayer/NinePatchRectLast3:visible")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
@@ -428,22 +416,10 @@ tracks/8/keys = {
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("CanvasLayer/NinePatchRectLast3:visible")
+tracks/9/path = NodePath("CanvasLayer/NinePatchRectLast2:visible")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-tracks/10/type = "value"
-tracks/10/imported = false
-tracks/10/enabled = true
-tracks/10/path = NodePath("CanvasLayer/NinePatchRectLast2:visible")
-tracks/10/interp = 1
-tracks/10/loop_wrap = true
-tracks/10/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
@@ -537,7 +513,7 @@ offset_bottom = 173.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("10_laybr")
 theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_04"
+text = "CONVO_TOUNI_DEXTER_03"
 
 [node name="NinePatchRectLast2" type="NinePatchRect" parent="CanvasLayer"]
 offset_left = 22.0
@@ -555,7 +531,7 @@ offset_bottom = 173.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("10_laybr")
 theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_03"
+text = "CONVO_TOUNI_DEXTER_02"
 
 [node name="NinePatchRectLast3" type="NinePatchRect" parent="CanvasLayer"]
 offset_left = 22.0
@@ -573,25 +549,7 @@ offset_bottom = 173.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("10_laybr")
 theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_02"
-
-[node name="NinePatchRectLast4" type="NinePatchRect" parent="CanvasLayer"]
-offset_left = 22.0
-offset_top = 445.0
-offset_right = 1131.0
-offset_bottom = 610.0
-texture = ExtResource("9_s2ut8")
-
-[node name="Label2" type="Label" parent="CanvasLayer/NinePatchRectLast4"]
-layout_mode = 0
-offset_left = 25.0
-offset_top = 16.0
-offset_right = 1083.0
-offset_bottom = 173.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("10_laybr")
-theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_01"
+text = "CONVO_TOUNI_DEXTER_01"
 
 [node name="NameTitle" type="NinePatchRect" parent="CanvasLayer"]
 offset_left = 23.0
