@@ -364,10 +364,10 @@ spritenameforinactive = "inactiveuntotern"
 position = Vector2(-147, -318)
 
 [node name="Convo_McSherry_Wendy_Sandy" parent="." instance=ExtResource("32_0cak3")]
-position = Vector2(-253, -310)
+position = Vector2(-236, -303)
 
 [node name="Convo_Monk_Cultist" parent="." instance=ExtResource("33_iudv2")]
-position = Vector2(-238, -183)
+position = Vector2(-252, -183)
 
 [editable path="PlayerTest"]
 [editable path="PlayerTest/MagicArrow"]
