@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=4 uid="uid://csx1p63u3hx5c"]
+[gd_scene load_steps=44 format=4 uid="uid://csx1p63u3hx5c"]
 
 [ext_resource type="Texture2D" uid="uid://xedep8lurfb2" path="res://assets/sprites/level backgrounds/massagcoav/massagcoav background.png" id="1_0fsrc"]
 [ext_resource type="Texture2D" uid="uid://da3dka07r2r6a" path="res://assets/sprites/CLIMB TILES SPRITE TEST.png" id="2_wj1c6"]
@@ -30,6 +30,7 @@
 [ext_resource type="PackedScene" uid="uid://b8mesd33vmisn" path="res://src/level objects/pushable_character.tscn" id="28_375mo"]
 [ext_resource type="PackedScene" uid="uid://bby01ihxgb7cg" path="res://src/level objects/pushable_barrier.tscn" id="29_2t1wm"]
 [ext_resource type="PackedScene" uid="uid://bhh06pctg58g6" path="res://src/level objects/pushable_button.tscn" id="30_x06qt"]
+[ext_resource type="PackedScene" uid="uid://c30hq4k47tpp8" path="res://src/npc characters/Convo_Harold_Henry_Holmes_Barney.tscn" id="31_la6xt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_slerl"]
 texture = ExtResource("2_wj1c6")
@@ -356,6 +357,9 @@ spriteforopen = "openuntotern"
 position = Vector2(32, -160)
 spritenameforactive = "activeuntotern"
 spritenameforinactive = "inactiveuntotern"
+
+[node name="Convo_Harold_Henry_Holmes_Barney" parent="." instance=ExtResource("31_la6xt")]
+position = Vector2(-217, -197)
 
 [editable path="PlayerTest"]
 [editable path="PlayerTest/MagicArrow"]
