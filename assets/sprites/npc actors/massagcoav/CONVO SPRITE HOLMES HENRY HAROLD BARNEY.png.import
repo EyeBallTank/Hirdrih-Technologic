@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rt0jpfcr2mna"
-path="res://.godot/imported/BARNEY SPRITES NPC.png-bcd22f35318a295a8b6d47e6aae8f82c.ctex"
+uid="uid://dhdnhruql1xcb"
+path="res://.godot/imported/CONVO SPRITE HOLMES HENRY HAROLD BARNEY.png-c140159ecd203620135a8c79b881deac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/npc actors/massagcoav/BARNEY SPRITES NPC.png"
-dest_files=["res://.godot/imported/BARNEY SPRITES NPC.png-bcd22f35318a295a8b6d47e6aae8f82c.ctex"]
+source_file="res://assets/sprites/npc actors/massagcoav/CONVO SPRITE HOLMES HENRY HAROLD BARNEY.png"
+dest_files=["res://.godot/imported/CONVO SPRITE HOLMES HENRY HAROLD BARNEY.png-c140159ecd203620135a8c79b881deac.ctex"]
 
 [params]
 
