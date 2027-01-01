@@ -1,12 +1,12 @@
-[gd_scene load_steps=36 format=3 uid="uid://b56ckxj8lnln7"]
+[gd_scene load_steps=34 format=3 uid="uid://b56ckxj8lnln7"]
 
 [ext_resource type="Script" path="res://src/npc characters/convo_borhr_otto.gd" id="1_cru5t"]
 [ext_resource type="Texture2D" uid="uid://ca1wk765afu85" path="res://assets/sprites/SPRITE CHAR HEIGHT TEST.png" id="2_3c6ph"]
-[ext_resource type="Texture2D" uid="uid://cjrcl6i5khvx5" path="res://assets/sprites/npc actors/massagcoav/CONVO SPRITE MCSHERRY WENDY SANDY.png" id="3_t0xyu"]
+[ext_resource type="Texture2D" uid="uid://cs0ex35tlntmf" path="res://assets/sprites/npc actors/massagcoav/CONVO SPRITE TOUNI DEXTER.png" id="3_2kinc"]
 [ext_resource type="Texture2D" uid="uid://15tv0o5xllrs" path="res://assets/sprites/npc actors/NPC SPEECH BALLOON SPRITE.png" id="4_764my"]
 [ext_resource type="Texture2D" uid="uid://by55i57cjocoo" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST BAR.png" id="5_py2n7"]
 [ext_resource type="Texture2D" uid="uid://0agtp3rilyp1" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST MARKER.png" id="6_7a4ue"]
-[ext_resource type="Texture2D" uid="uid://cpt6rbq2h57jv" path="res://assets/sprites/npc actors/massagcoav/NPC PORTRAITS MCSHERRY WENDY SANDY.png" id="7_eshy5"]
+[ext_resource type="Texture2D" uid="uid://cmdc34bre2gsg" path="res://assets/sprites/npc actors/massagcoav/NPC PORTRAITS TOUNI DEXTER.png" id="7_c7ms4"]
 [ext_resource type="Texture2D" uid="uid://b7dve5f7wcjox" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST BUTTONS.png" id="8_w3wwo"]
 [ext_resource type="Texture2D" uid="uid://bmkqfj1nom6rb" path="res://assets/sprites/sprite board text test.png" id="9_s2ut8"]
 [ext_resource type="FontFile" uid="uid://dodq4dp8dwf52" path="res://assets/font/nineteen-ninety-seven-font/NineteenNinetySeven-11XB.ttf" id="10_laybr"]
@@ -26,15 +26,15 @@ animations = [{
 "speed": 0.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ematb"]
-atlas = ExtResource("3_t0xyu")
-region = Rect2(0, 0, 169, 126)
+[sub_resource type="AtlasTexture" id="AtlasTexture_xnmo1"]
+atlas = ExtResource("3_2kinc")
+region = Rect2(0, 0, 122, 109)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_p25ly"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ematb")
+"texture": SubResource("AtlasTexture_xnmo1")
 }],
 "loop": false,
 "name": &"new_animation",
@@ -44,54 +44,30 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vkhlk"]
 size = Vector2(63, 46)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_j6ktm"]
-atlas = ExtResource("7_eshy5")
-region = Rect2(0, 0, 54, 57)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_w1q0d"]
-atlas = ExtResource("7_eshy5")
-region = Rect2(0, 171, 54, 57)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_m45su"]
-atlas = ExtResource("7_eshy5")
-region = Rect2(0, 114, 54, 57)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_k14e4"]
-atlas = ExtResource("7_eshy5")
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkpgw"]
+atlas = ExtResource("7_c7ms4")
 region = Rect2(0, 57, 54, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1eaem"]
+atlas = ExtResource("7_c7ms4")
+region = Rect2(0, 0, 54, 57)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lwhdg"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_j6ktm")
+"texture": SubResource("AtlasTexture_fkpgw")
 }],
 "loop": false,
-"name": &"mcsherry",
+"name": &"dexter",
 "speed": 0.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_w1q0d")
+"texture": SubResource("AtlasTexture_1eaem")
 }],
 "loop": false,
-"name": &"mcsherryupset",
-"speed": 0.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_m45su")
-}],
-"loop": false,
-"name": &"sandy",
-"speed": 0.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_k14e4")
-}],
-"loop": false,
-"name": &"wendy",
+"name": &"touni",
 "speed": 0.0
 }]
 
@@ -480,7 +456,7 @@ _data = {
 "RESET": SubResource("Animation_ksy2k")
 }
 
-[node name="Convo_McSherry_Wendy_Sandy" type="Area2D"]
+[node name="Convo_Touni_Dexter" type="Area2D"]
 collision_layer = 8
 script = ExtResource("1_cru5t")
 
@@ -490,7 +466,7 @@ position = Vector2(2, -24)
 sprite_frames = SubResource("SpriteFrames_ovk66")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="."]
-position = Vector2(-1.9313, -23)
+position = Vector2(1.19209e-07, -20)
 scale = Vector2(0.354268, 0.354268)
 sprite_frames = SubResource("SpriteFrames_p25ly")
 animation = &"new_animation"
