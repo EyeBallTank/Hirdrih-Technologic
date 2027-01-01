@@ -1,4 +1,4 @@
-[gd_scene load_steps=46 format=4 uid="uid://csx1p63u3hx5c"]
+[gd_scene load_steps=47 format=4 uid="uid://csx1p63u3hx5c"]
 
 [ext_resource type="Texture2D" uid="uid://xedep8lurfb2" path="res://assets/sprites/level backgrounds/massagcoav/massagcoav background.png" id="1_0fsrc"]
 [ext_resource type="Texture2D" uid="uid://da3dka07r2r6a" path="res://assets/sprites/CLIMB TILES SPRITE TEST.png" id="2_wj1c6"]
@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://c30hq4k47tpp8" path="res://src/npc characters/Convo_Harold_Henry_Holmes_Barney.tscn" id="31_la6xt"]
 [ext_resource type="PackedScene" uid="uid://dv2utxpjtitvp" path="res://src/npc characters/Convo_McSherry_Wendy_Sandy.tscn" id="32_0cak3"]
 [ext_resource type="PackedScene" uid="uid://cuqhegs8uc1tk" path="res://src/npc characters/Convo_Monk_Cultist.tscn" id="33_iudv2"]
+[ext_resource type="PackedScene" uid="uid://x3ewn5ykq3rf" path="res://src/npc characters/NPC_Cecille.tscn" id="34_efiau"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_slerl"]
 texture = ExtResource("2_wj1c6")
@@ -367,7 +368,10 @@ position = Vector2(-147, -318)
 position = Vector2(-236, -303)
 
 [node name="Convo_Monk_Cultist" parent="." instance=ExtResource("33_iudv2")]
-position = Vector2(-252, -183)
+position = Vector2(-328, -308)
+
+[node name="NPCCecille" parent="." instance=ExtResource("34_efiau")]
+position = Vector2(-258, -184)
 
 [editable path="PlayerTest"]
 [editable path="PlayerTest/MagicArrow"]
