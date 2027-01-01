@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" path="res://src/npc characters/convo_borhr_otto.gd" id="1_xnaqu"]
 [ext_resource type="Texture2D" uid="uid://ca1wk765afu85" path="res://assets/sprites/SPRITE CHAR HEIGHT TEST.png" id="2_5lfnp"]
-[ext_resource type="Texture2D" uid="uid://dhdnhruql1xcb" path="res://assets/sprites/npc actors/massagcoav/CONVO SPRITE HOLMES HENRY HAROLD BARNEY.png" id="3_xjna4"]
+[ext_resource type="Texture2D" uid="uid://cjrcl6i5khvx5" path="res://assets/sprites/npc actors/massagcoav/CONVO SPRITE MCSHERRY WENDY SANDY.png" id="3_57j1o"]
 [ext_resource type="Texture2D" uid="uid://15tv0o5xllrs" path="res://assets/sprites/npc actors/NPC SPEECH BALLOON SPRITE.png" id="4_sldne"]
 [ext_resource type="Texture2D" uid="uid://by55i57cjocoo" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST BAR.png" id="5_suyym"]
 [ext_resource type="Texture2D" uid="uid://0agtp3rilyp1" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST MARKER.png" id="6_tlpip"]
-[ext_resource type="Texture2D" uid="uid://cjbnk0hadqt1v" path="res://assets/sprites/npc actors/massagcoav/NPC PORTRAITS HOLMES HENRY HAROLD BARNEY.png" id="7_kcr6b"]
+[ext_resource type="Texture2D" uid="uid://cpt6rbq2h57jv" path="res://assets/sprites/npc actors/massagcoav/NPC PORTRAITS MCSHERRY WENDY SANDY.png" id="7_gl3p5"]
 [ext_resource type="Texture2D" uid="uid://b7dve5f7wcjox" path="res://assets/sprites/npc actors/CONVO TIMELINE TEST BUTTONS.png" id="8_oywur"]
 [ext_resource type="Texture2D" uid="uid://bmkqfj1nom6rb" path="res://assets/sprites/sprite board text test.png" id="9_kkrm7"]
 [ext_resource type="FontFile" uid="uid://dodq4dp8dwf52" path="res://assets/font/nineteen-ninety-seven-font/NineteenNinetySeven-11XB.ttf" id="10_530fp"]
@@ -26,15 +26,15 @@ animations = [{
 "speed": 0.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_qypp5"]
-atlas = ExtResource("3_xjna4")
-region = Rect2(0, 0, 154, 119)
+[sub_resource type="AtlasTexture" id="AtlasTexture_ematb"]
+atlas = ExtResource("3_57j1o")
+region = Rect2(0, 0, 169, 126)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_p25ly"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_qypp5")
+"texture": SubResource("AtlasTexture_ematb")
 }],
 "loop": false,
 "name": &"new_animation",
@@ -44,54 +44,54 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vkhlk"]
 size = Vector2(63, 46)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_2myi0"]
-atlas = ExtResource("7_kcr6b")
-region = Rect2(0, 57, 54, 57)
+[sub_resource type="AtlasTexture" id="AtlasTexture_j6ktm"]
+atlas = ExtResource("7_gl3p5")
+region = Rect2(0, 0, 54, 57)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_48j6s"]
-atlas = ExtResource("7_kcr6b")
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1q0d"]
+atlas = ExtResource("7_gl3p5")
 region = Rect2(0, 171, 54, 57)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_3fw0b"]
-atlas = ExtResource("7_kcr6b")
+[sub_resource type="AtlasTexture" id="AtlasTexture_m45su"]
+atlas = ExtResource("7_gl3p5")
 region = Rect2(0, 114, 54, 57)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_6wmdr"]
-atlas = ExtResource("7_kcr6b")
-region = Rect2(0, 0, 54, 57)
+[sub_resource type="AtlasTexture" id="AtlasTexture_k14e4"]
+atlas = ExtResource("7_gl3p5")
+region = Rect2(0, 57, 54, 57)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lwhdg"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2myi0")
+"texture": SubResource("AtlasTexture_j6ktm")
 }],
 "loop": false,
-"name": &"barney",
+"name": &"mcsherry",
 "speed": 0.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_48j6s")
+"texture": SubResource("AtlasTexture_w1q0d")
 }],
 "loop": false,
-"name": &"harold",
+"name": &"mcsherryupset",
 "speed": 0.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_3fw0b")
+"texture": SubResource("AtlasTexture_m45su")
 }],
 "loop": false,
-"name": &"henry",
+"name": &"sandy",
 "speed": 0.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_6wmdr")
+"texture": SubResource("AtlasTexture_k14e4")
 }],
 "loop": false,
-"name": &"holmes",
+"name": &"wendy",
 "speed": 0.0
 }]
 
@@ -514,7 +514,7 @@ position = Vector2(2, -24)
 sprite_frames = SubResource("SpriteFrames_ovk66")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="."]
-position = Vector2(-1.9313, -22)
+position = Vector2(-1.9313, -23)
 scale = Vector2(0.354268, 0.354268)
 sprite_frames = SubResource("SpriteFrames_p25ly")
 animation = &"new_animation"
