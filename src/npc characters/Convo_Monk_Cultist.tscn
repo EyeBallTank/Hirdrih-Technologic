@@ -181,7 +181,7 @@ animations = [{
 
 [sub_resource type="Animation" id="Animation_gkxkj"]
 resource_name = "Conversation"
-length = 20.0
+length = 9.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -237,7 +237,7 @@ tracks/4/path = NodePath("CanvasLayer/NPCPortrait:visible")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0, 19.8, 19.9),
+"times": PackedFloat32Array(0, 8.86667, 8.96667),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -249,10 +249,10 @@ tracks/5/path = NodePath("CanvasLayer/NameTitle/Label2:text")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 3.9, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
-"values": ["McSherry Triffelo"]
+"values": ["CONVO_NPC_MONK_NAME", "CONVO_NPC_MONK_NAME", "CONVO_NPC_CULTIST_NAME"]
 }
 tracks/6/type = "value"
 tracks/6/imported = false
@@ -261,10 +261,10 @@ tracks/6/path = NodePath("CanvasLayer/NPCPortrait:animation")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 3.9, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
-"values": [&"mcsherry"]
+"values": [&"monk", &"monk", &"cultist"]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
@@ -273,7 +273,7 @@ tracks/7/path = NodePath("CanvasLayer/NinePatchRectLast:visible")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(0, 19.8, 19.9),
+"times": PackedFloat32Array(0, 8.86667, 8.96667),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -285,7 +285,7 @@ tracks/8/path = NodePath("CanvasLayer/NinePatchRectLast2:visible")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
-"times": PackedFloat32Array(0, 14.9, 15),
+"times": PackedFloat32Array(0, 3.9, 4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, true, false]
@@ -413,6 +413,7 @@ collision_layer = 8
 script = ExtResource("1_gfxcc")
 
 [node name="height test" type="AnimatedSprite2D" parent="."]
+visible = false
 position = Vector2(2, -24)
 sprite_frames = SubResource("SpriteFrames_ovk66")
 
@@ -488,7 +489,7 @@ offset_bottom = 173.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("10_iirkc")
 theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_04"
+text = "CONVO_NPC_MONK_CULTIST_02"
 
 [node name="NinePatchRectLast2" type="NinePatchRect" parent="CanvasLayer"]
 offset_left = 22.0
@@ -506,7 +507,7 @@ offset_bottom = 173.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("10_iirkc")
 theme_override_font_sizes/font_size = 23
-text = "CONVO_NPC_MCSHERRY_WENDY_SANDY_03"
+text = "CONVO_NPC_MONK_CULTIST_01"
 
 [node name="NameTitle" type="NinePatchRect" parent="CanvasLayer"]
 offset_left = 23.0
