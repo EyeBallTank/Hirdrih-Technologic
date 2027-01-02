@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=4 uid="uid://bko73j7q5dwxc"]
+[gd_scene load_steps=44 format=4 uid="uid://bko73j7q5dwxc"]
 
 [ext_resource type="Texture2D" uid="uid://oeblsnm1ua61" path="res://assets/sprites/level backgrounds/massagcoav/farm background.png" id="1_khhy4"]
 [ext_resource type="Texture2D" uid="uid://da3dka07r2r6a" path="res://assets/sprites/CLIMB TILES SPRITE TEST.png" id="2_dofin"]
@@ -30,6 +30,7 @@
 [ext_resource type="PackedScene" uid="uid://b8mesd33vmisn" path="res://src/level objects/pushable_character.tscn" id="28_ebeto"]
 [ext_resource type="PackedScene" uid="uid://bby01ihxgb7cg" path="res://src/level objects/pushable_barrier.tscn" id="29_vq35t"]
 [ext_resource type="PackedScene" uid="uid://bhh06pctg58g6" path="res://src/level objects/pushable_button.tscn" id="30_dtldv"]
+[ext_resource type="PackedScene" uid="uid://b805jn5sdevb2" path="res://src/npc characters/Convo_Marta_Finn_Bella.tscn" id="31_5gvir"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_slerl"]
 texture = ExtResource("2_dofin")
@@ -205,7 +206,7 @@ scale = Vector2(0.991151, 0.99115)
 texture = ExtResource("1_khhy4")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="."]
-tile_map_data = PackedByteArray("AAD8//n/AQABAAAAAAD7//n/AQABAAAAAAD6//n/AQABAAAAAAD5//n/AQABAAAAAAD4//n/AQABAAAAAAD4//j/AQABAAAAAAA=")
+tile_map_data = PackedByteArray("AAD8//n/AQABAAAAAAD7//n/AQABAAAAAAD6//n/AQABAAAAAAD5//n/AQABAAAAAAD4//n/AQABAAAAAAD4//j/AQABAAAAAAD0//b/AQABAAAAAADz//b/AQABAAAAAADy//b/AQABAAAAAADx//b/AQABAAAAAADw//b/AQABAAAAAADv//b/AQABAAAAAAA=")
 tile_set = SubResource("TileSet_0olp1")
 
 [node name="FrontTiles" type="TileMapLayer" parent="."]
@@ -356,6 +357,9 @@ spriteforopen = "openuntotern"
 position = Vector2(32, -160)
 spritenameforactive = "activeuntotern"
 spritenameforinactive = "inactiveuntotern"
+
+[node name="Convo_Marta_Finn_Bella" parent="." instance=ExtResource("31_5gvir")]
+position = Vector2(-247, -186)
 
 [editable path="PlayerTest"]
 [editable path="PlayerTest/MagicArrow"]
